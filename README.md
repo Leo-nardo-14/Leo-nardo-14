@@ -202,15 +202,7 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 # 🐍 Mis Contribuciones
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg" alt="Snake animation"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg" alt="github contribution grid snake animation" />
 </p>
 
 > **Nota:** Esta animación se genera automáticamente en la rama `output` mediante el workflow `.github/workflows/snake.yml` con **Platane/snk** en el repositorio `Leo-nardo-14/Leo-nardo-14`.
