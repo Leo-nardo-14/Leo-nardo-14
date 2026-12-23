@@ -207,6 +207,12 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg" />
+</picture>
+
 > **Nota:** Para que esta animación funcione deberás configurar el workflow del repositorio **platane/snk** en tu perfil de GitHub.
 
 ---
