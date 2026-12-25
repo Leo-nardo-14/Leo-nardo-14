@@ -85,21 +85,13 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!--                ESTADÍSTICAS DE GITHUB                     -->
 <!-- ========================================================= -->
   
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-light.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake Animation"
-    src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-light.svg"
-  />
-</picture>
+</p>
 
+<p align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 <!-- ========================================================= -->
 <!--                 PROYECTOS DESTACADOS                      -->
@@ -121,6 +113,10 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!--                  SNAKE CONTRIBUTION                       -->
 <!-- ========================================================= -->
 
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg" alt="github contribution grid snake animation" />
+  <img
+    src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg"
+    alt="GitHub Contribution Snake Animation"
+  />
 </p>
