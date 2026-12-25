@@ -114,9 +114,10 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!-- ========================================================= -->
 
 
+
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake.svg"
-    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg"
+    alt="GitHub Soft Dark Contribution Snake"
   />
 </p>
