@@ -1,15 +1,12 @@
 <!-- ========================================================= -->
 <!--                    HEADER / PORTADA                        -->
 <!-- ========================================================= -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:4F46E5,100:06B6D4&text=Leonar%20Loarte&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Futuro%20Ingeniero%20de%20Inteligencia%20Artificial&descAlignY=60" />
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas%20al%20perfil&color=0e75b6&style=for-the-badge" alt="Contador de visitas"/>
+  <img src="./assets/Loqui.jpeg" alt="Banner de Leonardo Loarte" width="100%" />
 </p>
 
 <h3 align="center">
-  Hola, me llamo Leonar Loarte 👋
+  HOLA MUNDO !!, Me llamo Leonardo 
 </h3>
 
 <p align="center">
