@@ -85,13 +85,20 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!--                ESTADÍSTICAS DE GITHUB                     -->
 <!-- ========================================================= -->
   
-</p>
-
-<p align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
-
-</p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-light.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-light.svg"
+  />
+</picture>
 
 
 <!-- ========================================================= -->
