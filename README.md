@@ -2,7 +2,7 @@
 <!--                    HEADER / PORTADA                        -->
 <!-- ========================================================= -->
 <p align="center">
-  <img src="./assets/Loqui.jpeg" alt="Banner de Leonardo Loarte" width="100%" />
+  <img src="./assets/Loqui2.jpeg" alt="Banner de Leonardo Loarte" width="100%" />
 </p>
 
 <h3 align="center">
@@ -21,28 +21,21 @@
 <!--                       SOBRE MÍ                            -->
 <!-- ========================================================= -->
 
-# 🚀 Sobre mí
-
-Soy estudiante de Ingeniería con orientación a **Inteligencia Artificial**, apasionado por desarrollar soluciones que combinen **software**, **machine learning** y **automatización**.
+Estudiante de Ingeniería con orientación a **Inteligencia Artificial**, apasionado por desarrollar soluciones que combinen **software**, **machine learning** y **automatización**.
 
 Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructuras de datos e IA aplicada mientras construyo proyectos reales que integran desarrollo de software moderno.
 
-- 🔭 Actualmente trabajo en una aplicación de escritorio basada en **Electron + React + TypeScript + Supabase + IA**.
-- 🌱 Estoy aprendiendo **Machine Learning**, **Deep Learning**, **estructuras de datos**, **algoritmos** y **arquitecturas para IA**.
-- 👯 Busco colaborar en proyectos Open Source relacionados con **Python**, **IA**, **automatización** y **desarrollo Full Stack**.
-- 💬 Puedes preguntarme sobre **Python**, **TypeScript**, **React**, **Electron**, **Supabase**, **Machine Learning** y desarrollo de aplicaciones.
-- 📫 Contáctame mediante **LinkedIn** o **correo electrónico**.
-- ⚡ Dato curioso: disfruto convertir ideas complejas en aplicaciones funcionales mediante programación e inteligencia artificial.
-
+- Actualmente trabajo en una aplicación de escritorio basada en **Electron + React + TypeScript + Supabase + IA**.
+- Estoy aprendiendo **Machine Learning**, **Deep Learning**, **estructuras de datos**, **algoritmos** y **arquitecturas para IA**.
+- Busco colaborar en proyectos Open Source relacionados con **Python**, **IA**, **automatización** y **desarrollo Full Stack**.
+- Puedes preguntarme sobre **Python**, **TypeScript**, **React**, **Electron**, **Supabase**, **Machine Learning** y desarrollo de aplicaciones.
+- Contáctame mediante **LinkedIn** o **correo electrónico**.
+- Dato curioso: disfruto convertir ideas complejas en aplicaciones funcionales mediante programación e inteligencia artificial.
 ---
 
 <!-- ========================================================= -->
 <!--                 HERRAMIENTAS DE TRABAJO                   -->
 <!-- ========================================================= -->
-
-# 🛠️ Mis Herramientas de Trabajo
-
-## 💻 Lenguajes
 
 <p>
 
@@ -58,14 +51,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
-</p>
-
----
-
-## ⚙️ Frameworks y Librerías
-
-<p>
-
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 
 <img src="https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9"/>
@@ -74,25 +59,9 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 
-</p>
-
----
-
-## 🗄️ Bases de Datos
-
-<p>
-
 <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-</p>
-
----
-
-## 🖥️ IDEs y Editores
-
-<p>
 
 <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white"/>
 
@@ -100,27 +69,11 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
-</p>
-
----
-
-## 🚀 Control de versiones y despliegue
-
-<p>
-
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
-
-</p>
-
----
-
-## 📚 Otras herramientas
-
-<p>
 
 <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
 
@@ -135,8 +88,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!-- ========================================================= -->
 <!--                ESTADÍSTICAS DE GITHUB                     -->
 <!-- ========================================================= -->
-
-# 📊 Estadísticas de GitHub
 
 <p align="center">
 
@@ -196,8 +147,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!--                  SNAKE CONTRIBUTION                       -->
 <!-- ========================================================= -->
 
-# 🐍 Mis Contribuciones
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg" alt="github contribution grid snake animation" />
 </p>
@@ -209,16 +158,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!-- ========================================================= -->
 <!--                         FOOTER                            -->
 <!-- ========================================================= -->
-
-<p align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:4F46E5,100:06B6D4"/>
-
-</p>
-
-<h3 align="center">
-
-⭐ Gracias por visitar mi perfil ⭐
 
 </h3>
 
