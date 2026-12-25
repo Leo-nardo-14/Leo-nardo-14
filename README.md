@@ -6,7 +6,7 @@
 </p>
 
 <h3 align="center">
-  HOLA MUNDO !!, Me llamo Leonardo 
+  HOLA MUNDO !! Me llamo Leonardo 
 </h3>
 
 <p align="center">
@@ -14,8 +14,6 @@
     <img src="https://readme-typing-svg.herokuapp.com/?lines=Soy+un+futuro+Ingeniero+de+Inteligencia+Artificial!;Estoy+explorando+el+mundo+de+la+IA;Desarrollo+aplicaciones+con+Python+y+TypeScript;Transformando+ideas+en+soluciones+inteligentes&center=true&width=700&height=50">
   </a>
 </p>
-
----
 
 <!-- ========================================================= -->
 <!--                       SOBRE MÍ                            -->
@@ -31,7 +29,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 - Puedes preguntarme sobre **Python**, **TypeScript**, **React**, **Electron**, **Supabase**, **Machine Learning** y desarrollo de aplicaciones.
 - Contáctame mediante **LinkedIn** o **correo electrónico**.
 - Dato curioso: disfruto convertir ideas complejas en aplicaciones funcionales mediante programación e inteligencia artificial.
----
 
 <!-- ========================================================= -->
 <!--                 HERRAMIENTAS DE TRABAJO                   -->
@@ -83,7 +80,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 </p>
 
----
 
 <!-- ========================================================= -->
 <!--                ESTADÍSTICAS DE GITHUB                     -->
@@ -91,9 +87,9 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=leo-nardo-14&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leo-nardo-14&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -103,13 +99,11 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 
 </p>
 
----
 
 <!-- ========================================================= -->
 <!--                 PROYECTOS DESTACADOS                      -->
 <!-- ========================================================= -->
 
-# ⭐ Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías | Repositorio |
 |----------|-------------|-------------|-------------|
@@ -117,13 +111,10 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 | 🤖 **Proyecto de Machine Learning** | Proyecto de clasificación supervisada y clustering jerárquico para análisis de datos utilizando Python y Scikit-learn. | ![Python](https://img.shields.io/badge/Python-blue?style=flat-square) ![Scikit](https://img.shields.io/badge/Scikit--Learn-orange?style=flat-square) | 🔗 TU_LINK |
 | 🌐 **Aplicación Web Full Stack** | Plataforma web desarrollada con React y Supabase desplegada en Netlify. | ![React](https://img.shields.io/badge/React-blue?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-green?style=flat-square) ![Netlify](https://img.shields.io/badge/Netlify-teal?style=flat-square) | 🔗 TU_LINK |
 
----
 
 <!-- ========================================================= -->
 <!--                 REDES SOCIALES                            -->
 <!-- ========================================================= -->
-
-# 📬 Contacto
 
 <p align="center">
 
@@ -135,13 +126,12 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/TU_USUARIO">
+<a href="https://github.com/leo-nardo-14">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
----
 
 <!-- ========================================================= -->
 <!--                  SNAKE CONTRIBUTION                       -->
@@ -151,15 +141,7 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
   <img src="https://raw.githubusercontent.com/Leo-nardo-14/Leo-nardo-14/output/github-snake-dark.svg" alt="github contribution grid snake animation" />
 </p>
 
-> **Nota:** Esta animación se genera automáticamente en la rama `output` mediante el workflow `.github/workflows/snake.yml` con **Platane/snk** en el repositorio `Leo-nardo-14/Leo-nardo-14`.
 
----
-
-<!-- ========================================================= -->
-<!--                         FOOTER                            -->
-<!-- ========================================================= -->
-
-</h3>
 
 <p align="center">
 
