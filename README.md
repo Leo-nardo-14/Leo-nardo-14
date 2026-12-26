@@ -97,14 +97,6 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!--                 PROYECTOS DESTACADOS                      -->
 <!-- ========================================================= -->
 
-
-| Proyecto | Descripción | Tecnologías | Repositorio |
-|----------|-------------|-------------|-------------|
-| 🧠 **Sistema de Diagnóstico Asistido por IA** | Aplicación de escritorio para análisis de imágenes médicas utilizando modelos ONNX, generación automática de reportes PDF y envío de correos mediante Edge Functions. | ![Python](https://img.shields.io/badge/Python-blue?style=flat-square) ![Electron](https://img.shields.io/badge/Electron-black?style=flat-square) ![React](https://img.shields.io/badge/React-blue?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat-square) | 🔗 TU_LINK |
-| 🤖 **Proyecto de Machine Learning** | Proyecto de clasificación supervisada y clustering jerárquico para análisis de datos utilizando Python y Scikit-learn. | ![Python](https://img.shields.io/badge/Python-blue?style=flat-square) ![Scikit](https://img.shields.io/badge/Scikit--Learn-orange?style=flat-square) | 🔗 TU_LINK |
-| 🌐 **Aplicación Web Full Stack** | Plataforma web desarrollada con React y Supabase desplegada en Netlify. | ![React](https://img.shields.io/badge/React-blue?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-green?style=flat-square) ![Netlify](https://img.shields.io/badge/Netlify-teal?style=flat-square) | 🔗 TU_LINK |
-
-
 <!-- ========================================================= -->
 <!--                 REDES SOCIALES                            -->
 <!-- ========================================================= -->
