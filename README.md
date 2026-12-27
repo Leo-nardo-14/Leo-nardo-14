@@ -11,14 +11,13 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Soy+un+futuro+Ingeniero+de+Inteligencia+Artificial!;Estoy+explorando+el+mundo+de+la+IA;Desarrollo+aplicaciones+con+Python+y+TypeScript;Transformando+ideas+en+soluciones+inteligentes&center=true&width=700&height=50">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+de+Inteligencia+Artificial;Apasionado+por+Machine+Learning;Aprendiendo+Ciencia+de+Datos" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- ========================================================= -->
 <!--                       SOBRE MÍ                            -->
 <!-- ========================================================= -->
-
 Estudiante de Ingeniería con orientación a **Inteligencia Artificial**, apasionado por desarrollar soluciones que combinen **software**, **machine learning** y **automatización**.
 
 Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructuras de datos e IA aplicada mientras construyo proyectos reales que integran desarrollo de software moderno.
