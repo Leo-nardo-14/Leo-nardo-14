@@ -10,7 +10,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
+  <a>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+de+Inteligencia+Artificial;Apasionado+por+Machine+Learning;Aprendiendo+Ciencia+de+Datos" alt="Typing SVG" />
   </a>
 </p>
@@ -84,12 +84,8 @@ Actualmente me encuentro fortaleciendo mis conocimientos en algoritmos, estructu
 <!--                ESTADÍSTICAS DE GITHUB                     -->
 <!-- ========================================================= -->
   
-</p>
-
 <p align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=tokyonight&hide_border=true"/>
-
+  <img width="70%" src="https://streak-stats.demolab.com?user=leo-nardo-14&theme=tokyonight&hide_border=true" alt="Racha de contribuciones de GitHub" />
 </p>
 
 <!-- ========================================================= -->
